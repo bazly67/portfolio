@@ -1,0 +1,324 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0b0f19;
+            color: #ffffff;
+            line-height: 1.6;
+        }
+
+        /* NAVBAR */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 10%;
+            background: #0b0f19;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 1px solid #20283a;
+        }
+
+        .logo {
+            font-size: 22px;
+            font-weight: bold;
+            color: #60a5fa;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        nav a {
+            color: #cbd5e1;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #60a5fa;
+        }
+
+        /* HERO */
+        .hero {
+            min-height: 85vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 80px 10%;
+        }
+
+        .hero h1 {
+            font-size: clamp(40px, 7vw, 72px);
+            line-height: 1.1;
+            margin: 15px 0;
+        }
+
+        .hero h1 span {
+            color: #60a5fa;
+        }
+
+        .hero p {
+            max-width: 600px;
+            color: #94a3b8;
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+
+        .tag {
+            color: #60a5fa;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #3b82f6;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 6px;
+            text-decoration: none;
+            width: fit-content;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #2563eb;
+            transform: translateY(-3px);
+        }
+
+        /* GENERAL SECTION */
+        section {
+            padding: 90px 10%;
+        }
+
+        .section-title {
+            font-size: 32px;
+            margin-bottom: 35px;
+        }
+
+        .section-title span {
+            color: #60a5fa;
+        }
+
+        .about-text {
+            max-width: 750px;
+            color: #94a3b8;
+        }
+
+        /* CARDS */
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #151c2c;
+            padding: 25px;
+            border: 1px solid #263247;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-6px);
+            border-color: #60a5fa;
+        }
+
+        .card h3 {
+            color: #60a5fa;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            color: #94a3b8;
+            font-size: 14px;
+        }
+
+        /* SKILLS */
+        .skill {
+            display: inline-block;
+            background: #151c2c;
+            border: 1px solid #263247;
+            padding: 10px 18px;
+            margin: 5px;
+            border-radius: 5px;
+            color: #bfdbfe;
+        }
+
+        /* CONTACT */
+        .contact p {
+            color: #94a3b8;
+            margin-bottom: 15px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #64748b;
+            border-top: 1px solid #20283a;
+        }
+
+        @media (max-width: 600px) {
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav ul {
+                gap: 15px;
+                font-size: 13px;
+            }
+
+            .hero {
+                min-height: 75vh;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav>
+        <div class="logo">MyPortfolio.</div>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- HERO -->
+    <div class="hero" id="home">
+        <div class="tag">Hello, I'm</div>
+
+        <h1>Your Name<br>
+            <span>Future Data Engineer.</span>
+        </h1>
+
+        <p>
+            A Computer Science student passionate about
+            technology, programming and data engineering.
+            Always learning and exploring new possibilities.
+        </p>
+
+        <a href="#about" class="btn">Explore My Portfolio</a>
+    </div>
+
+    <!-- ABOUT -->
+    <section id="about">
+        <h2 class="section-title">About <span>Me.</span></h2>
+
+        <p class="about-text">
+            I am currently pursuing a Bachelor's Degree in
+            Computer Science, specialising in Data Engineering
+            at Universiti Teknologi Malaysia (UTM).
+
+            I am interested in programming, database management,
+            data analytics and emerging technologies.
+            My goal is to continuously improve my technical
+            skills and gain practical experience through projects.
+        </p>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education">
+        <h2 class="section-title">My <span>Education.</span></h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>Universiti Teknologi Malaysia</h3>
+                <p>Bachelor of Computer Science</p>
+                <p>Specialisation: Data Engineering</p>
+                <p>2026 – Present</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+        <h2 class="section-title">My <span>Skills.</span></h2>
+
+        <div>
+            <span class="skill">C++</span>
+            <span class="skill">HTML</span>
+            <span class="skill">CSS</span>
+            <span class="skill">Problem Solving</span>
+            <span class="skill">Database</span>
+            <span class="skill">Microsoft Office</span>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+        <h2 class="section-title">My <span>Projects.</span></h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Smart Cafeteria System</h3>
+                <p>
+                    A student cafeteria system designed to manage
+                    meal subsidies, container discounts and food waste.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Portfolio Website</h3>
+                <p>
+                    A personal website built using HTML and CSS
+                    to showcase my background, skills and projects.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Coming Soon</h3>
+                <p>
+                    More projects and experiences will be added
+                    as I continue my learning journey.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact">
+        <h2 class="section-title">Get In <span>Touch.</span></h2>
+
+        <p>Email: yourname@email.com</p>
+        <p>Location: Johor, Malaysia</p>
+
+        <a href="mailto:yourname@email.com" class="btn">
+            Contact Me
+        </a>
+    </section>
+
+    <footer>
+        <p>© 2026 Your Name. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
